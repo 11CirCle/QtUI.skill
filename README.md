@@ -101,10 +101,3 @@ Qt 界面设计工具集位于 /path/to/qt-ui-designer，当涉及 Qt 桌面应�
 - HTML 预览: 单页 HTML，内嵌样式，引用 lucide 图标 CDN
 - QSS 代码: 每个风格提供可直接使用的 Qt 样式表
 
-## 许可
-
-MIT License
-
----
-
-Made for Qt developers.
